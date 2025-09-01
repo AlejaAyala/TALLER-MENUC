@@ -1,0 +1,315 @@
+import java.util.Scanner;
+
+public class Restaurante{
+
+    public static void restaurante(String [] args){
+
+        int opcion;
+
+        do{
+
+            opcion = principal();
+           switch(opcion){
+
+            case 1: 
+                System.out.println("Haz elegido la opcion de Entradas");
+                entradas();
+                break;
+
+
+            case 2: 
+                System.out.println("Haz elegido la opcion de Platos principales");
+                platos();
+                break;
+
+            case 3: 
+                System.out.println("Haz elegido la opcion de Bebidas");
+                bebidas();
+                break;
+
+            case 4: 
+                System.out.println("Elección terminada");
+                principal();
+                break;
+
+            default: 
+                System.out.println("Elección no válida");
+
+           } 
+        }while(opcion != 4);//Terminar con el programa
+    }
+
+    public static int principal(){
+
+        Scanner entrada = new Scanner(System.in);
+        int opcion = 0;
+        System.out.println("oooo----oooo----oooo----oooo");
+        System.out.println("o    Menú del Principal    o");
+        System.out.println("o 1. Entradas             o");
+        System.out.println("o 2. Platos Principales    o");
+        System.out.println("o 3. Bebidas               o");
+        System.out.println("o 4. Salir                 o");
+        System.out.println("oooo----oooo----oooo----oooo");
+        System.out.println("");
+        System.out.print("Selecciona una opción: ");
+
+        opcion = entrada.nextInt();
+        return opcion;
+
+    }
+
+
+    // Creacion del menu de entradas del restaurante
+
+    public static int entradas(){
+
+        Scanner entrada = new Scanner(System.in);
+        int subOpcion;
+        do {
+        System.out.println("oooo----oooo----oooo----oooo");
+        System.out.println("o      Menú de Entrada     o");
+        System.out.println("o 1. Tortilla de queso     o");
+        System.out.println("o 2. Tortilla de jamón     o");
+        System.out.println("o 3. Morcilla tradicional  o");
+        System.out.println("o 4. Menu principal        o");
+        System.out.println("oooo----oooo----oooo----oooo");
+        System.out.println("");
+        System.out.print("Selecciona una opción: ");
+        subOpcion = entrada.nextInt();
+        
+
+         switch(subOpcion){
+
+            case 1: 
+                System.out.println("Haz elegido la tortilla de queso");
+                pago();
+                break;
+            case 2: 
+                System.out.println("Haz elegido la tortilla de jamón");
+                pago();
+                break;
+            case 3: 
+                System.out.println("Haz elegido la Morcilla tradicional");
+                pago();
+                break;
+
+            case 4: 
+                System.out.println("Regresaste al menú principal");
+                principal();
+                break;
+
+            default: 
+                System.out.println("Elección no válida");
+
+           }
+
+           return subOpcion;
+
+        }while(subOpcion != 4);//Regresa al menu principal
+    }
+    
+    // Creacion del sub menu de Platos principales
+
+    public static int platos(){
+
+        Scanner entrada = new Scanner(System.in);
+        int subOpcion;
+        do {
+        System.out.println("oooooo----oooo----oooo----oooooo");
+        System.out.println("o  Menú de Platos principales  o");
+        System.out.println("o 1. Arroz con pollo           o");
+        System.out.println("o 2. Arroz con carne           o");
+        System.out.println("o 3. Paella de mariscos        o");
+        System.out.println("o 4. Menu principal            o");
+        System.out.println("oooooo----oooo----oooo----oooooo");
+        System.out.println("");
+        System.out.print("Selecciona una opción: ");
+        subOpcion = entrada.nextInt();
+        
+
+         switch(subOpcion){
+
+            case 1: 
+                System.out.println("Haz elegido el arroz con pollo");
+                pago();
+                break;
+            case 2: 
+                System.out.println("Haz elegido el arroz con carne");
+                pago();
+                break;
+            case 3: 
+                System.out.println("Haz elegido la paella de mariscos ");
+                pago();
+                break;
+
+            case 4: 
+                System.out.println("Regresaste al menú principal");
+                principal();
+                break;
+
+            default: 
+                System.out.println("Elección no válida");
+
+           }
+
+           return subOpcion;
+
+        }while(subOpcion != 4);//Regresa al menu principal
+    }
+    // Creacion del sub menu de bebidas +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+    public static int bebidas(){
+
+        Scanner entrada = new Scanner(System.in);
+        int subOpcion;
+        do {
+        System.out.println("oooo----oooo----oooo----oooo----oooo----oooo");
+        System.out.println("o             Menú de Bebidas              o");
+        System.out.println("o 1. Agua                                  o");
+        System.out.println("o 2. Gaseosa                               o");
+        System.out.println("o 3. Jugo natural (lulo, fresa Maraculla)  o");
+        System.out.println("o 4. Menu principal                        o");
+        System.out.println("oooo----oooo----oooo----oooo----oooo----oooo");
+        System.out.println("");
+        System.out.print("Selecciona una opción: ");
+        subOpcion = entrada.nextInt();
+        
+
+         switch(subOpcion){
+
+            case 1: 
+                System.out.println("Haz elegido agua");
+                pago();
+                break;
+            case 2: 
+                System.out.println("Haz elegido gaseosa");
+                pago();
+                break;
+            case 3: 
+                System.out.println("Haz elegido jugo natural");
+                pago();
+                break;
+
+            case 4: 
+                System.out.println("Regresaste al menú principal");
+                principal();
+                break;
+
+            default: 
+                System.out.println("Elección no válida");
+
+           }
+
+           return subOpcion;
+
+        }while(subOpcion != 4);//Regresa al menu principal
+    }
+
+    // Creacion de portal para pagos +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+    public static int pago(){
+
+        Scanner entrada = new Scanner(System.in);
+        int subOpcion;
+        do {
+        System.out.println("oooo----oooo----oooo----oooo");
+        System.out.println("o      Medio de Pago       o");
+        System.out.println("o 1. Targeta de credito    o");
+        System.out.println("o 2. Tarjeta de débito     o");
+        System.out.println("o 3. Efectivo o pse        o");
+        System.out.println("o 4. Menu principal        o");
+        System.out.println("oooo----oooo----oooo----oooo");
+        System.out.println("");
+        System.out.print("Selecciona una opción: ");
+        subOpcion = entrada.nextInt();
+        
+
+         switch(subOpcion){
+
+            case 1: 
+                System.out.println("Haz elegido el medio de pago con tarjeta de crédito");
+                terminarPago();
+                break;
+            case 2: 
+                System.out.println("Haz elegido el medio de pago con tarjeta de débito");
+                terminarPago();
+                break;
+            case 3: 
+                System.out.println("Haz elegido el medio de pago con PSE/Efectivo");
+                terminarPago();
+                break;
+
+            case 4: 
+                System.out.println("Regresaste al menú principal");
+                principal();
+                break;
+
+            default: 
+                System.out.println("Elección no válida");
+
+           }
+
+           return subOpcion;
+
+        }while(subOpcion != 4);//Regresa al menu principal
+    }
+
+    // Creacion de ventana de pago exitoso +++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+    public static int terminarPago(){
+
+        Scanner entrada = new Scanner(System.in);
+        int subOpcion;
+        do {
+        System.out.println("oooo----oooo----oooo----oooo");
+        System.out.println("o      Realizar pago       o");
+        System.out.println("o 1. Pagar                 o");
+        System.out.println("o 2. Cancelar              o");
+        System.out.println("o 3. Menu anterior         o");
+        System.out.println("o 4. Salir                 o");
+        System.out.println("oooo----oooo----oooo----oooo");
+        System.out.println("");
+        System.out.print("Selecciona una opción: ");
+        subOpcion = entrada.nextInt();
+        
+
+        subOpcion = terminarPago();
+        
+         switch(subOpcion){
+
+            case 1: 
+                System.out.println("Haz elegido la realización del pago");
+                System.out.println("");
+                System.out.println("Gracias por tu pago");
+                System.out.println("");
+
+                break;
+            case 2: 
+                System.out.println("Haz elegido cancelar el pago");
+                System.out.println("");
+                
+                
+                break;
+            case 3: 
+                System.out.println("Regresaste al menu de medio de pago");
+                System.out.println("");
+                pago();
+                break;
+
+            case 4: 
+                System.out.println("Regresaste al menú principal");
+                System.out.println("");
+                principal();
+                break;
+
+            default: 
+                System.out.println("Elección no válida");
+
+           }
+
+           return subOpcion;
+
+        }while(subOpcion != 4);//Regresa al menu principal
+    }
+
+
+}// Terminacion de la clase ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
